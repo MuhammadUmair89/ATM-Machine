@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e0f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.atm-container {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+}
+h1 {
+    margin-bottom: 20px;
+    color: lightblue;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: lightskyblue;
+    border: 2px;
+    color: rgb(5, 5, 5);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #1b7bbb;
+}
+.hiiden {
+    display: none;
+}
+input[type = "number"]{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+#error-message {
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+}
